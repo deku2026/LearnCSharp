@@ -4,6 +4,7 @@
     <AssemblyName>Part06_1_MessagingPatterns</AssemblyName>
   </PropertyGroup>
   <ItemGroup>
+    <PackageReference Include="Npgsql" />
     <ProjectReference Include="..\Asp_Campus.Contracts\Asp_Campus.Contracts.csproj" />
     <PackageReference Include="Npgsql.EntityFrameworkCore.PostgreSQL" />
     <PackageReference Include="Microsoft.EntityFrameworkCore.Design">
